@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1824" height="603" viewBox="0 0 1824 603" role="img" aria-labelledby="title desc">
+<title id="title">Late dispatches at a small online retailer — fishbone diagram</title>
+<desc id="desc">18% of orders missed the promised dispatch date in August. Causes are hypotheses to investigate. Status reflects the recorded assessment; a diagram, a leaf cause, or an investigation priority does not establish causation.</desc>
+<rect width="100%" height="100%" fill="#f8fafc"/>
+<g font-family="system-ui, sans-serif">
+<text x="32" y="35" fill="#253449" font-size="23" font-weight="700"><tspan x="32" dy="0">Late dispatches at a small online retailer</tspan></text>
+<path d="M32 290 H1514" stroke="#20344d" stroke-width="4"/>
+<path d="M1504 283 l12 7 -12 7" fill="#20344d"/>
+<rect x="1522" y="239.0" width="260" height="102" rx="12" fill="#20344d"/>
+<text x="1538" y="264.0" fill="#a9d9df" font-size="11" font-weight="700"><tspan x="1538" dy="0">OBSERVED EFFECT</tspan></text>
+<text x="1538" y="288.0" fill="white" font-size="14" font-weight="600"><tspan x="1538" dy="0">18% of orders missed the</tspan><tspan x="1538" dy="18">promised dispatch date in</tspan><tspan x="1538" dy="18">August</tspan></text>
+<path d="M412 133 L500 290" stroke="#78909c" stroke-width="2.5" fill="none"/>
+<text x="44" y="107" fill="#253449" font-size="16" font-weight="700"><tspan x="44" dy="0">People</tspan></text>
+<g><title>New staff cannot process exception orders [hypothesis]</title>
+<path d="M46 184 H440.5859872611465" stroke="#64748b" fill="none" stroke-width="1.4"/>
+<text x="46" y="157" fill="#64748b" font-size="13" font-weight="400"><tspan x="46" dy="0">cause-1: New staff cannot process</tspan><tspan x="46" dy="18">exception orders</tspan></text>
+</g>
+<path d="M412 443 L500 290" stroke="#78909c" stroke-width="2.5" fill="none"/>
+<text x="44" y="465" fill="#253449" font-size="16" font-weight="700"><tspan x="44" dy="0">Machines</tspan></text>
+<g><title>Label printer stalls during the afternoon peak [inconclusive]</title>
+<path d="M46 420 H425.2287581699346" stroke="#a66b08" fill="none" stroke-width="1.4"/>
+<text x="46" y="393" fill="#a66b08" font-size="13" font-weight="400"><tspan x="46" dy="0">cause-2: Label printer stalls during</tspan><tspan x="46" dy="18">the afternoon peak</tspan></text>
+</g>
+<path d="M900 133 L988 290" stroke="#78909c" stroke-width="2.5" fill="none"/>
+<text x="532" y="107" fill="#253449" font-size="16" font-weight="700"><tspan x="532" dy="0">Methods</tspan></text>
+<g><title>Orders wait for a single end-of-day batch [supported]</title>
+<path d="M534 184 H928.5859872611464" stroke="#087f6e" fill="none" stroke-width="1.4"/>
+<text x="534" y="157" fill="#087f6e" font-size="13" font-weight="400"><tspan x="534" dy="0">cause-3: Orders wait for a single end-</tspan><tspan x="534" dy="18">of-day batch</tspan></text>
+</g>
+<g><title>Batch schedule predates the earlier carrier cutoff [hypothesis]</title>
+<path d="M558 244 H914.5859872611464 L928.5859872611464 184" stroke="#64748b" fill="none" stroke-width="1.4"/>
+<text x="558" y="217" fill="#64748b" font-size="13" font-weight="400"><tspan x="558" dy="0">cause-7: Batch schedule predates the</tspan><tspan x="558" dy="18">earlier carrier cutoff</tspan></text>
+</g>
+<path d="M900 443 L988 290" stroke="#78909c" stroke-width="2.5" fill="none"/>
+<text x="532" y="465" fill="#253449" font-size="16" font-weight="700"><tspan x="532" dy="0">Materials</tspan></text>
+<g><title>Popular box sizes run out before replenishment [hypothesis]</title>
+<path d="M534 420 H913.2287581699346" stroke="#64748b" fill="none" stroke-width="1.4"/>
+<text x="534" y="393" fill="#64748b" font-size="13" font-weight="400"><tspan x="534" dy="0">cause-4: Popular box sizes run out</tspan><tspan x="534" dy="18">before replenishment</tspan></text>
+</g>
+<path d="M1388 133 L1476 290" stroke="#78909c" stroke-width="2.5" fill="none"/>
+<text x="1020" y="107" fill="#253449" font-size="16" font-weight="700"><tspan x="1020" dy="0">Measurement</tspan></text>
+<g><title>Dashboard counts label creation as dispatch [hypothesis]</title>
+<path d="M1022 184 H1416.5859872611466" stroke="#64748b" fill="none" stroke-width="1.4"/>
+<text x="1022" y="157" fill="#64748b" font-size="13" font-weight="400"><tspan x="1022" dy="0">cause-5: Dashboard counts label</tspan><tspan x="1022" dy="18">creation as dispatch</tspan></text>
+</g>
+<path d="M1388 443 L1476 290" stroke="#78909c" stroke-width="2.5" fill="none"/>
+<text x="1020" y="465" fill="#253449" font-size="16" font-weight="700"><tspan x="1020" dy="0">Environment</tspan></text>
+<g><title>Loading bay is shared with inbound deliveries [hypothesis]</title>
+<path d="M1022 420 H1401.2287581699347" stroke="#64748b" fill="none" stroke-width="1.4"/>
+<text x="1022" y="393" fill="#64748b" font-size="13" font-weight="400"><tspan x="1022" dy="0">cause-6: Loading bay is shared with</tspan><tspan x="1022" dy="18">inbound deliveries</tspan></text>
+</g>
+<circle cx="34" cy="547" r="5" fill="#64748b"/>
+<text x="46" y="551" fill="#253449" font-size="13" font-weight="400"><tspan x="46" dy="0">hypothesis</tspan></text>
+<circle cx="204" cy="547" r="5" fill="#087f6e"/>
+<text x="216" y="551" fill="#253449" font-size="13" font-weight="400"><tspan x="216" dy="0">supported</tspan></text>
+<circle cx="374" cy="547" r="5" fill="#be4152"/>
+<text x="386" y="551" fill="#253449" font-size="13" font-weight="400"><tspan x="386" dy="0">refuted</tspan></text>
+<circle cx="544" cy="547" r="5" fill="#a66b08"/>
+<text x="556" y="551" fill="#253449" font-size="13" font-weight="400"><tspan x="556" dy="0">inconclusive</tspan></text>
+<text x="32" y="583" fill="#253449" font-size="12" font-weight="400"><tspan x="32" dy="0">Possible causes • Read branches toward the effect • Validate with evidence</tspan></text>
+</g></svg>

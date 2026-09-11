@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Late dispatches at a small online retailer — Ishikawa</title><style>
+:root { color-scheme: light; } * { box-sizing: border-box; }
+body { margin:0; font:16px/1.65 system-ui,sans-serif; color:#20344d; background:#f2f5f8; }
+main { max-width:1200px; margin:40px auto; padding:0 24px 60px; }
+h1 { font-size:36px; line-height:1.2; } h2 { margin-top:32px; }
+.eyebrow { color:#087f6e; letter-spacing:.16em; font-size:12px; font-weight:700; }
+.effect { font-size:22px; } .note,small { color:#53657a; }
+.diagram { overflow:auto; background:#f8fafc; border:1px solid #dce3ea; border-radius:12px; }
+.diagram svg { display:block; width:100%; height:auto; } .diagram.expanded svg { width:auto; }
+.metrics { display:flex; flex-wrap:wrap; gap:12px; margin:24px 0; }
+.metrics span { background:white; border:1px solid #dce3ea; padding:12px 18px; border-radius:8px; }
+details { background:white; padding:18px 22px; border:1px solid #dce3ea; border-radius:10px; margin:12px 0; }
+summary { cursor:pointer; font-weight:600; } .badge { color:white; padding:3px 8px; font-size:12px; border-radius:5px; }
+li { margin:10px 0; } a { color:#087f6e; } p,li { overflow-wrap:anywhere; white-space:pre-line; }
+input,select { font:inherit; padding:8px; border:1px solid #aebcca; border-radius:6px; max-width:100%; }
+.controls { display:flex; flex-wrap:wrap; gap:18px; } [hidden] { display:none!important; }
+:target { outline:3px solid #087f6e; }
+@media print { .controls { display:none; } .diagram svg, .diagram.expanded svg { width:100%; height:auto; }
+main { margin:0; } details { break-inside:avoid; } }
+</style></head><body><main><div class="eyebrow">ISHIKAWA / CAUSE AND EFFECT</div>
+<h1>Late dispatches at a small online retailer</h1><p class="effect">18% of orders missed the promised dispatch date in August</p><p>Fictional teaching example. Target: fewer than 5% late dispatches. Scope: warehouse acceptance through carrier handoff; excludes delivery transit.</p>
+<p class="note">Causes are hypotheses to investigate. Status reflects the recorded assessment; a diagram, a leaf cause, or an investigation priority does not establish causation.</p><div class="metrics"><span><b>6</b> categories</span><span><b>7</b> causes</span><span><b>3</b> evidence</span><span><b>2</b> actions</span></div>
+<p class="controls"><label><input id="zoom" type="checkbox"> Full-size diagram (scroll to explore)</label></p>
+<div class="diagram"><svg xmlns="http://www.w3.org/2000/svg" width="1824" height="603" viewBox="0 0 1824 603" role="img" aria-labelledby="title desc">
+<title id="title">Late dispatches at a small online retailer — fishbone diagram</title>
+<desc id="desc">18% of orders missed the promised dispatch date in August. Causes are hypotheses to investigate. Status reflects the recorded assessment; a diagram, a leaf cause, or an investigation priority does not establish causation.</desc>
+<rect width="100%" height="100%" fill="#f8fafc"/>
+<g font-family="system-ui, sans-serif">
+<text x="32" y="35" fill="#253449" font-size="23" font-weight="700"><tspan x="32" dy="0">Late dispatches at a small online retailer</tspan></text>
+<path d="M32 290 H1514" stroke="#20344d" stroke-width="4"/>
+<path d="M1504 283 l12 7 -12 7" fill="#20344d"/>
+<rect x="1522" y="239.0" width="260" height="102" rx="12" fill="#20344d"/>
+<text x="1538" y="264.0" fill="#a9d9df" font-size="11" font-weight="700"><tspan x="1538" dy="0">OBSERVED EFFECT</tspan></text>
+<text x="1538" y="288.0" fill="white" font-size="14" font-weight="600"><tspan x="1538" dy="0">18% of orders missed the</tspan><tspan x="1538" dy="18">promised dispatch date in</tspan><tspan x="1538" dy="18">August</tspan></text>
+<path d="M412 133 L500 290" stroke="#78909c" stroke-width="2.5" fill="none"/>
+<text x="44" y="107" fill="#253449" font-size="16" font-weight="700"><tspan x="44" dy="0">People</tspan></text>
+<a href="#cause-cause-1">
+<g><title>New staff cannot process exception orders [hypothesis]</title>
+<path d="M46 184 H440.5859872611465" stroke="#64748b" fill="none" stroke-width="1.4"/>
+<text x="46" y="157" fill="#64748b" font-size="13" font-weight="400"><tspan x="46" dy="0">cause-1: New staff cannot process</tspan><tspan x="46" dy="18">exception orders</tspan></text>
+</g>
+</a>
+<path d="M412 443 L500 290" stroke="#78909c" stroke-width="2.5" fill="none"/>
+<text x="44" y="465" fill="#253449" font-size="16" font-weight="700"><tspan x="44" dy="0">Machines</tspan></text>
+<a href="#cause-cause-2">
+<g><title>Label printer stalls during the afternoon peak [inconclusive]</title>
+<path d="M46 420 H425.2287581699346" stroke="#a66b08" fill="none" stroke-width="1.4"/>
+<text x="46" y="393" fill="#a66b08" font-size="13" font-weight="400"><tspan x="46" dy="0">cause-2: Label printer stalls during</tspan><tspan x="46" dy="18">the afternoon peak</tspan></text>
+</g>
+</a>
+<path d="M900 133 L988 290" stroke="#78909c" stroke-width="2.5" fill="none"/>
+<text x="532" y="107" fill="#253449" font-size="16" font-weight="700"><tspan x="532" dy="0">Methods</tspan></text>
+<a href="#cause-cause-3">
+<g><title>Orders wait for a single end-of-day batch [supported]</title>
+<path d="M534 184 H928.5859872611464" stroke="#087f6e" fill="none" stroke-width="1.4"/>
+<text x="534" y="157" fill="#087f6e" font-size="13" font-weight="400"><tspan x="534" dy="0">cause-3: Orders wait for a single end-</tspan><tspan x="534" dy="18">of-day batch</tspan></text>
+</g>
+</a>
+<a href="#cause-cause-7">
+<g><title>Batch schedule predates the earlier carrier cutoff [hypothesis]</title>
+<path d="M558 244 H914.5859872611464 L928.5859872611464 184" stroke="#64748b" fill="none" stroke-width="1.4"/>
+<text x="558" y="217" fill="#64748b" font-size="13" font-weight="400"><tspan x="558" dy="0">cause-7: Batch schedule predates the</tspan><tspan x="558" dy="18">earlier carrier cutoff</tspan></text>
+</g>
+</a>
+<path d="M900 443 L988 290" stroke="#78909c" stroke-width="2.5" fill="none"/>
+<text x="532" y="465" fill="#253449" font-size="16" font-weight="700"><tspan x="532" dy="0">Materials</tspan></text>
+<a href="#cause-cause-4">
+<g><title>Popular box sizes run out before replenishment [hypothesis]</title>
+<path d="M534 420 H913.2287581699346" stroke="#64748b" fill="none" stroke-width="1.4"/>
+<text x="534" y="393" fill="#64748b" font-size="13" font-weight="400"><tspan x="534" dy="0">cause-4: Popular box sizes run out</tspan><tspan x="534" dy="18">before replenishment</tspan></text>
+</g>
+</a>
+<path d="M1388 133 L1476 290" stroke="#78909c" stroke-width="2.5" fill="none"/>
+<text x="1020" y="107" fill="#253449" font-size="16" font-weight="700"><tspan x="1020" dy="0">Measurement</tspan></text>
+<a href="#cause-cause-5">
+<g><title>Dashboard counts label creation as dispatch [hypothesis]</title>
+<path d="M1022 184 H1416.5859872611466" stroke="#64748b" fill="none" stroke-width="1.4"/>
+<text x="1022" y="157" fill="#64748b" font-size="13" font-weight="400"><tspan x="1022" dy="0">cause-5: Dashboard counts label</tspan><tspan x="1022" dy="18">creation as dispatch</tspan></text>
+</g>
+</a>
+<path d="M1388 443 L1476 290" stroke="#78909c" stroke-width="2.5" fill="none"/>
+<text x="1020" y="465" fill="#253449" font-size="16" font-weight="700"><tspan x="1020" dy="0">Environment</tspan></text>
+<a href="#cause-cause-6">
+<g><title>Loading bay is shared with inbound deliveries [hypothesis]</title>
+<path d="M1022 420 H1401.2287581699347" stroke="#64748b" fill="none" stroke-width="1.4"/>
+<text x="1022" y="393" fill="#64748b" font-size="13" font-weight="400"><tspan x="1022" dy="0">cause-6: Loading bay is shared with</tspan><tspan x="1022" dy="18">inbound deliveries</tspan></text>
+</g>
+</a>
+<circle cx="34" cy="547" r="5" fill="#64748b"/>
+<text x="46" y="551" fill="#253449" font-size="13" font-weight="400"><tspan x="46" dy="0">hypothesis</tspan></text>
+<circle cx="204" cy="547" r="5" fill="#087f6e"/>
+<text x="216" y="551" fill="#253449" font-size="13" font-weight="400"><tspan x="216" dy="0">supported</tspan></text>
+<circle cx="374" cy="547" r="5" fill="#be4152"/>
+<text x="386" y="551" fill="#253449" font-size="13" font-weight="400"><tspan x="386" dy="0">refuted</tspan></text>
+<circle cx="544" cy="547" r="5" fill="#a66b08"/>
+<text x="556" y="551" fill="#253449" font-size="13" font-weight="400"><tspan x="556" dy="0">inconclusive</tspan></text>
+<text x="32" y="583" fill="#253449" font-size="12" font-weight="400"><tspan x="32" dy="0">Possible causes • Read branches toward the effect • Validate with evidence</tspan></text>
+</g></svg></div>
+<h2>Investigation gaps</h2><ul><li>5 causes without evidence</li><li>1 causes with conflicting evidence</li><li>0 empty categories</li><li>2 open actions</li></ul>
+<p>Priorities are user-assigned, from 1 (low) to 5 (high). Leaf causes are the ends of recorded why chains.</p>
+<h2>Cause register</h2><div class="controls"><label>Search <input id="search" type="search"></label>
+<label>Status <select id="status"><option value="">All</option><option>hypothesis</option><option>supported</option><option>refuted</option><option>inconclusive</option></select></label></div>
+<section><h2>People</h2><details class="cause" id="cause-cause-1" data-status="hypothesis" open><summary><span class="badge" style="background:#64748b">hypothesis</span> New staff cannot process exception orders <small>cause-1</small></summary><p>Parent: Category branch · Depth: 0 · Investigation priority: 3</p><p><b>Mechanism:</b> Exception handling requires a supervisor</p><p><b>Assessment:</b> Not assessed</p><h4>Evidence</h4><ul><li>No evidence recorded.</li></ul><h4>Actions</h4><ul><li>No actions recorded.</li></ul></details></section><section><h2>Machines</h2><details class="cause" id="cause-cause-2" data-status="inconclusive" open><summary><span class="badge" style="background:#a66b08">inconclusive</span> Label printer stalls during the afternoon peak <small>cause-2</small></summary><p>Parent: Category branch · Depth: 0 · Investigation priority: 4</p><p><b>Mechanism:</b> Print queues delay packed orders</p><p><b>Assessment:</b> Stalls alone do not explain lateness; compare workload and queue duration.</p><h4>Evidence</h4><ul><li><b>supports</b>: Printer stalls occurred on four sampled days<br><small>Source: Fictional maintenance log</small></li><li><b>contradicts</b>: Two days with stalls had no late dispatches<br><small>Source: Fictional dispatch log</small></li></ul><h4>Actions</h4><ul><li>No actions recorded.</li></ul></details></section><section><h2>Methods</h2><details class="cause" id="cause-cause-3" data-status="supported" open><summary><span class="badge" style="background:#087f6e">supported</span> Orders wait for a single end-of-day batch <small>cause-3</small></summary><p>Parent: Category branch · Depth: 0 · Investigation priority: 5</p><p><b>Mechanism:</b> Late batches miss the carrier cutoff</p><p><b>Assessment:</b> The timing pattern supports the proposed mechanism; a schedule trial is still needed.</p><h4>Evidence</h4><ul><li><b>supports</b>: Late orders clustered in the final release batch on 8 of 10 sampled days<br><small>Source: Fictional warehouse event-log review, August sample</small></li></ul><h4>Actions</h4><ul><li>No actions recorded.</li></ul></details><details class="cause" id="cause-cause-7" data-status="hypothesis" open><summary><span class="badge" style="background:#64748b">hypothesis</span> Batch schedule predates the earlier carrier cutoff <small>cause-7</small></summary><p>Parent: <a href="#cause-cause-3">cause-3</a> · Depth: 1 · Investigation priority: 5</p><p><b>Mechanism:</b> The schedule was not revised when pickup changed</p><p><b>Assessment:</b> Not assessed</p><h4>Evidence</h4><ul><li>No evidence recorded.</li></ul><h4>Actions</h4><ul><li><b>investigation · planned</b>: Trial hourly release batches for two weeks<br>Owner: Warehouse lead<br>Success criterion: Late dispatch rate below 5%, with order volume recorded<br>Outcome: Pending</li></ul></details></section><section><h2>Materials</h2><details class="cause" id="cause-cause-4" data-status="hypothesis" open><summary><span class="badge" style="background:#64748b">hypothesis</span> Popular box sizes run out before replenishment <small>cause-4</small></summary><p>Parent: Category branch · Depth: 0 · Investigation priority: 3</p><p><b>Mechanism:</b> Packers wait for suitable packaging</p><p><b>Assessment:</b> Not assessed</p><h4>Evidence</h4><ul><li>No evidence recorded.</li></ul><h4>Actions</h4><ul><li>No actions recorded.</li></ul></details></section><section><h2>Measurement</h2><details class="cause" id="cause-cause-5" data-status="hypothesis" open><summary><span class="badge" style="background:#64748b">hypothesis</span> Dashboard counts label creation as dispatch <small>cause-5</small></summary><p>Parent: Category branch · Depth: 0 · Investigation priority: 4</p><p><b>Mechanism:</b> Uncollected orders appear dispatched</p><p><b>Assessment:</b> Not assessed</p><h4>Evidence</h4><ul><li>No evidence recorded.</li></ul><h4>Actions</h4><ul><li><b>investigation · planned</b>: Compare label timestamps with carrier acceptance scans<br>Owner: Operations analyst<br>Success criterion: Quantify the share misclassified as dispatched<br>Outcome: Pending</li></ul></details></section><section><h2>Environment</h2><details class="cause" id="cause-cause-6" data-status="hypothesis" open><summary><span class="badge" style="background:#64748b">hypothesis</span> Loading bay is shared with inbound deliveries <small>cause-6</small></summary><p>Parent: Category branch · Depth: 0 · Investigation priority: 2</p><p><b>Mechanism:</b> Congestion blocks carrier access</p><p><b>Assessment:</b> Not assessed</p><h4>Evidence</h4><ul><li>No evidence recorded.</li></ul><h4>Actions</h4><ul><li>No actions recorded.</li></ul></details></section><footer><p class="note">Generated locally with Ishikawa. Sources remain as supplied by the analyst.</p></footer>
+</main><script>
+const search=document.getElementById('search'), status=document.getElementById('status');
+document.getElementById('zoom').addEventListener('change', event=>{
+document.querySelector('.diagram').classList.toggle('expanded', event.target.checked); });
+function filter() { document.querySelectorAll('.cause').forEach(el=>{
+el.hidden=!(el.textContent.toLowerCase().includes(search.value.toLowerCase()) && (!status.value || el.dataset.status===status.value));
+}); }
+search.addEventListener('input',filter); status.addEventListener('change',filter);
+function reveal() { const el=document.getElementById(location.hash.slice(1)); if(el && el.matches('.cause')) {
+search.value=''; status.value=''; filter(); el.open=true; el.scrollIntoView(); } }
+window.addEventListener('hashchange',reveal); reveal();
+</script></body></html>

@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ishikawa"
+version = "0.1.0"
+description = "Structured cause-and-effect analysis and fishbone diagrams"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["click>=8.1", "pydantic>=2.7"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6", "build>=1"]
+
+[project.scripts]
+ishikawa = "ishikawa.cli:main"
+
+[project.urls]
+Repository = "https://github.com/expectedparrot/ishikawa"
+Issues = "https://github.com/expectedparrot/ishikawa/issues"
+
+[tool.setuptools.packages.find]
+include = ["ishikawa*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100

@@ -1,0 +1,149 @@
+{
+  "schema_version": "1.0",
+  "title": "Late dispatches at a small online retailer",
+  "effect": "18% of orders missed the promised dispatch date in August",
+  "context": "Fictional teaching example. Target: fewer than 5% late dispatches. Scope: warehouse acceptance through carrier handoff; excludes delivery transit.",
+  "categories": [
+    {
+      "id": "cat-1",
+      "name": "People"
+    },
+    {
+      "id": "cat-2",
+      "name": "Machines"
+    },
+    {
+      "id": "cat-3",
+      "name": "Methods"
+    },
+    {
+      "id": "cat-4",
+      "name": "Materials"
+    },
+    {
+      "id": "cat-5",
+      "name": "Measurement"
+    },
+    {
+      "id": "cat-6",
+      "name": "Environment"
+    }
+  ],
+  "causes": [
+    {
+      "id": "cause-1",
+      "category_id": "cat-1",
+      "label": "New staff cannot process exception orders",
+      "parent_id": null,
+      "mechanism": "Exception handling requires a supervisor",
+      "status": "hypothesis",
+      "rationale": "",
+      "priority": 3
+    },
+    {
+      "id": "cause-2",
+      "category_id": "cat-2",
+      "label": "Label printer stalls during the afternoon peak",
+      "parent_id": null,
+      "mechanism": "Print queues delay packed orders",
+      "status": "inconclusive",
+      "rationale": "Stalls alone do not explain lateness; compare workload and queue duration.",
+      "priority": 4
+    },
+    {
+      "id": "cause-3",
+      "category_id": "cat-3",
+      "label": "Orders wait for a single end-of-day batch",
+      "parent_id": null,
+      "mechanism": "Late batches miss the carrier cutoff",
+      "status": "supported",
+      "rationale": "The timing pattern supports the proposed mechanism; a schedule trial is still needed.",
+      "priority": 5
+    },
+    {
+      "id": "cause-4",
+      "category_id": "cat-4",
+      "label": "Popular box sizes run out before replenishment",
+      "parent_id": null,
+      "mechanism": "Packers wait for suitable packaging",
+      "status": "hypothesis",
+      "rationale": "",
+      "priority": 3
+    },
+    {
+      "id": "cause-5",
+      "category_id": "cat-5",
+      "label": "Dashboard counts label creation as dispatch",
+      "parent_id": null,
+      "mechanism": "Uncollected orders appear dispatched",
+      "status": "hypothesis",
+      "rationale": "",
+      "priority": 4
+    },
+    {
+      "id": "cause-6",
+      "category_id": "cat-6",
+      "label": "Loading bay is shared with inbound deliveries",
+      "parent_id": null,
+      "mechanism": "Congestion blocks carrier access",
+      "status": "hypothesis",
+      "rationale": "",
+      "priority": 2
+    },
+    {
+      "id": "cause-7",
+      "category_id": "cat-3",
+      "label": "Batch schedule predates the earlier carrier cutoff",
+      "parent_id": "cause-3",
+      "mechanism": "The schedule was not revised when pickup changed",
+      "status": "hypothesis",
+      "rationale": "",
+      "priority": 5
+    }
+  ],
+  "evidence": [
+    {
+      "id": "ev-1",
+      "cause_id": "cause-3",
+      "observation": "Late orders clustered in the final release batch on 8 of 10 sampled days",
+      "source": "Fictional warehouse event-log review, August sample",
+      "relation": "supports"
+    },
+    {
+      "id": "ev-2",
+      "cause_id": "cause-2",
+      "observation": "Printer stalls occurred on four sampled days",
+      "source": "Fictional maintenance log",
+      "relation": "supports"
+    },
+    {
+      "id": "ev-3",
+      "cause_id": "cause-2",
+      "observation": "Two days with stalls had no late dispatches",
+      "source": "Fictional dispatch log",
+      "relation": "contradicts"
+    }
+  ],
+  "actions": [
+    {
+      "id": "action-1",
+      "cause_id": "cause-7",
+      "description": "Trial hourly release batches for two weeks",
+      "kind": "investigation",
+      "owner": "Warehouse lead",
+      "success_criterion": "Late dispatch rate below 5%, with order volume recorded",
+      "status": "planned",
+      "outcome": ""
+    },
+    {
+      "id": "action-2",
+      "cause_id": "cause-5",
+      "description": "Compare label timestamps with carrier acceptance scans",
+      "kind": "investigation",
+      "owner": "Operations analyst",
+      "success_criterion": "Quantify the share misclassified as dispatched",
+      "status": "planned",
+      "outcome": ""
+    }
+  ]
+}

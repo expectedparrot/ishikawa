@@ -1,0 +1,2 @@
+recursive-include examples *.json *.svg *.html *.md
+recursive-include docs/assets *.png
