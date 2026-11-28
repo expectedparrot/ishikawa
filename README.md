@@ -14,7 +14,7 @@ actions. The core workflow runs locally without API keys or rendering services.
 
 ![Example fishbone](examples/late-dispatch/fishbone.svg)
 
-Planning a study with Ishikawa? Read the [workflow guide](GUIDE.md) before drafting the plan. It is available before installation.
+Run `ishikawa guide` for the workflow and `ishikawa next` in the project directory for the next step.
 
 ## Install and try
 
