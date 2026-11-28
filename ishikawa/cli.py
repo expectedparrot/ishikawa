@@ -332,6 +332,9 @@ def report(output, force):
     emit({"path": str(output), "format": output.suffix[1:]}, project)
 
 
+app.add_command(agent_start, name="guide")
+
+
 def main():
     try:
         app(standalone_mode=False, prog_name="ishikawa")

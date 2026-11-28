@@ -14,6 +14,8 @@ actions. The core workflow runs locally without API keys or rendering services.
 
 ![Example fishbone](examples/late-dispatch/fishbone.svg)
 
+Run `ishikawa guide` for the workflow and `ishikawa next` in the project directory for the next step.
+
 ## Install and try
 
 Requires Python 3.11 or newer. Install the CLI from GitHub:
