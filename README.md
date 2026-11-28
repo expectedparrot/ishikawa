@@ -14,6 +14,8 @@ actions. The core workflow runs locally without API keys or rendering services.
 
 ![Example fishbone](examples/late-dispatch/fishbone.svg)
 
+Planning a study with Ishikawa? Read the [workflow guide](GUIDE.md) before drafting the plan. It is available before installation.
+
 ## Install and try
 
 Requires Python 3.11 or newer. Install the CLI from GitHub:
